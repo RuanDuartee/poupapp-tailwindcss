@@ -17,8 +17,8 @@ function App() {
         <Main>
           <SearchInput name="q"></SearchInput>
           <div>
-            <Typograph variant={"h1"}>Olá, Ruan!</Typograph>
-            <Typograph variant={"body"}>
+            <Typograph variant="h1">Olá Ruan!</Typograph>
+            <Typograph variant="body">
               Veja como estão suas finanças hoje.
             </Typograph>
           </div>
@@ -26,7 +26,7 @@ function App() {
             <Card>
               <Card.Header>Orçamento diário disponível:</Card.Header>
               <Card.Body>
-                <DailyBudget value={42} />
+                <DailyBudget value={200} />
               </Card.Body>
             </Card>
             <Card>
